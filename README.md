@@ -1,8 +1,8 @@
 # Toddler's One-Line Negotiation
 
 ![make.fun](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65.svg)
-![submissions](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/submissions.svg)
-![score](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/score.svg)
+[![rank](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/rayarvan77/toddler-talks-1220/rank.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/leaderboard)
+[![reward](https://make.fun/badge/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65/rayarvan77/toddler-talks-1220/reward.svg)](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65)
 
 Entry for the bounty at [make.fun](https://make.fun/bounty/u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65).
 
